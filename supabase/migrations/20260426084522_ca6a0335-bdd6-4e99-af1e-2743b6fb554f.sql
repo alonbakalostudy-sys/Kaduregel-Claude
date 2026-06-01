@@ -1,0 +1,1 @@
+UPDATE public.field_teams SET color = '#111111' WHERE team_key = 'a' AND color = '#ef4444';
